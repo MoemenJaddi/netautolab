@@ -1,0 +1,7 @@
+# Default owner for everything
+*                @MoemenJaddi
+
+# Sensitive areas
+/drivers/        @MoemenJaddi
+/security/       @MoemenJaddi
+/.github/        @MoemenJaddi
